@@ -8,6 +8,8 @@
   <PropertyGroup>
     <RootNamespace>Gears.Connectors.Sftp</RootNamespace>
     <Description>The Gears SFTP connector: folders on SSH servers as connected storage, signed in with a password or a key, the host key pinned.</Description>
+    <!-- The tests are a project of their own, below this one. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);tests/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
